@@ -1,11 +1,11 @@
 import React, { useLayoutEffect, useRef, useState } from "react";
-import { DECOS } from "../../../data/landing/library.js";
-import { illustratedBinding } from "../../../data/landing/library-art.js";
-import { ILLUSTRATED_COVERS } from "../../../data/landing/illustrated-covers.js";
-import { MOBILE_ORNAMENT_ART, MOBILE_WOODS, SHELF_LABELS, STATUS_LABELS, libraryBookInfo } from "../../../data/landing/mobile-library.js";
-import { imageAsset } from "../../../lib/image-assets.js";
-import { mobileItemDimensions } from "../../../lib/mobile-library-layout.js";
-import FairyLights from "../FairyLights";
+import { DECOS } from "../../../../data/landing/library.js";
+import { illustratedBinding } from "../../../../data/landing/library-art.js";
+import { ILLUSTRATED_COVERS } from "../../../../data/landing/illustrated-covers.js";
+import { MOBILE_ORNAMENT_ART, MOBILE_WOODS, SHELF_LABELS, STATUS_LABELS, libraryBookInfo } from "../../../../data/landing/mobile-library.js";
+import { imageAsset } from "../../../../lib/image-assets.js";
+import { mobileItemDimensions } from "../../../../lib/mobile-library-layout.js";
+import FairyLights from "./FairyLights.jsx";
 
 const atlas = imageAsset("/images/decorations/library-editorial/binding-atlas.png");
 const botanical = imageAsset("/images/decorations/library-editorial/ornament-botanical-v2.png");

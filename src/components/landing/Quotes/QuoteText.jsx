@@ -1,5 +1,5 @@
 import React from "react";
-import "./styles.css";
+import "./QuoteText.css";
 
 export default function QuoteText({ text, className = "", breakBefore }) {
   const words = ('“' + text + '”').split(/\s+/);

@@ -1,17 +1,17 @@
-import "../shared/actions.css";
-import FairyLights from "../FairyLights";
-import "../shared/dialog.css";
-import "../shared/typography.css";
+import "../../shared/actions.css";
+import FairyLights from "./FairyLights.jsx";
+import "../../shared/dialog.css";
+import "../../shared/typography.css";
 import React, { useState, useLayoutEffect, useRef } from "react";
-import MobileLibraryDialog from "../MobileLibraryDialog";
-import { MEDIA_QUERIES } from "../../../config/breakpoints.js";
-import "./styles.css";
-import useLibraryHands from "../../../hooks/useLibraryHands.js";
+import MobileLibraryDialog from "./MobileLibraryDialog.jsx";
+import { MEDIA_QUERIES } from "../../../../config/breakpoints.js";
+import "./DesktopLibraryDialog.css";
+import useLibraryHands from "../../../../hooks/useLibraryHands.js";
 import LibraryBookFaces from "./LibraryBookFaces.jsx";
-import LibraryPets from "../LibraryPets";
-import { BOOK_SEARCH_NOTE } from "../../../data/landing/library.js";
-import { illustratedBinding } from "../../../data/landing/library-art.js";
-import { LIBRARY_BOOK_PERSPECTIVE } from "../../../lib/library-motion.js";
+import LibraryPets from "./LibraryPets.jsx";
+import { BOOK_SEARCH_NOTE } from "../../../../data/landing/library.js";
+import { illustratedBinding } from "../../../../data/landing/library-art.js";
+import { LIBRARY_BOOK_PERSPECTIVE } from "../../../../lib/library-motion.js";
 export default function ModalLibrary(values) {
   const {
     caseFrame,

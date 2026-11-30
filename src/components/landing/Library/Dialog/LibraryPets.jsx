@@ -1,8 +1,7 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
-import "./styles.css";
-import StoryGuests from "../StoryGuests";
-import guests from "../../../data/library-visitors.json";
-import { shelfGuestPosition, visitorScale } from "../../../lib/guest-layout.js";
+import StoryGuests from "../../Characters/StoryGuests.jsx";
+import guests from "../../../../data/library-visitors.json";
+import { shelfGuestPosition, visitorScale } from "../../../../lib/guest-layout.js";
 
 const maxScale = Math.max(...guests.filter(guest => guest.kind === "creature").map(guest => visitorScale(guest, "shelf")));
 

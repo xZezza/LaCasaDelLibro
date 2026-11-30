@@ -1,4 +1,4 @@
-import { imageAsset } from "../../../lib/image-assets.js";
+import { imageAsset } from "../../../../lib/image-assets.js";
 
 const shelfArtwork = imageAsset("/images/decorations/library-editorial/approved-cutout.png");
 

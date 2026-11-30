@@ -1,9 +1,9 @@
 import React from "react";
 import { createPortal } from "react-dom";
-import ModalAccessibility from "../../../hooks/ModalAccessibility.jsx";
-import ModalLibrary from "../ModalLibrary/index.jsx";
+import ModalAccessibility from "../../../../hooks/ModalAccessibility.jsx";
+import ModalLibrary from "../Dialog/DesktopLibraryDialog.jsx";
 import DesktopLibraryPreview from "./DesktopLibraryPreview.jsx";
-import LibraryController from "./LibraryController.js";
+import LibraryController from "../LibraryController.js";
 import MobileLibraryPreview from "./MobileLibraryPreview.jsx";
 import "./LibraryPreview.css";
 

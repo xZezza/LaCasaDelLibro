@@ -1,7 +1,7 @@
 import React from "react";
 import { illustratedCoverFor } from "../../../data/landing/illustrated-covers.js";
 import IllustratedCover from "./IllustratedCover.jsx";
-import "./styles.css";
+import "./BookCover.css";
 export default function BookCover({book,titleClass}){
   const illustrated = illustratedCoverFor(book.t);
   return <div className="salon-s44 book-cover-face" data-illustrated={!!illustrated} style={{'--cover-bg':book.bg,'--cover-ink':book.ink,'--cover-accent':book.accent}}>

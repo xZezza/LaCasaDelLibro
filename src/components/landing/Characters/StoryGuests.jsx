@@ -1,8 +1,8 @@
 import { visitorScale } from "../../../lib/guest-layout.js";
 import { imageAsset } from "../../../lib/image-assets.js";
 import React, { useEffect, useRef, useState } from "react";
-import "./styles.css";
-import { openCharacterSheet } from "../CharacterSheet";
+import "./StoryGuests.css";
+import { openCharacterSheet } from "./CharacterSheet.jsx";
 import guests from "../../../data/library-visitors.json";
 
 const groups = {

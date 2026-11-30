@@ -1,6 +1,10 @@
 ---
 import '../styles/global.css';
-import Landing from '../components/landing/index.jsx';
+import CharacterSheet from '../components/landing/Characters/CharacterSheet.jsx';
+import '../components/landing/styles.css';
+import Navbar from '../components/landing/Navbar/index.jsx';
+import QuoteHardDays from '../components/landing/Quotes/QuoteHardDays.jsx';
+import QuoteStars from '../components/landing/Quotes/QuoteStars.jsx';
 import Hero from '../components/landing/Hero/Hero.astro';
 import Carousel from '../components/landing/BooksCarousel/BooksCarouselSection.astro';
 import Library from '../components/landing/Library/LibrarySection.astro';
@@ -44,14 +48,21 @@ const description='A home for your books and the feelings they leave behind. Exp
         if (!["Alt", "Control", "Meta", "Shift"].includes(key)) delete root.dataset.focusInput;
       }, { capture: true });
     </script>
-    <Landing client:load>
-      <Hero slot="hero" />
-      <Carousel slot="carousel" />
-      <Library slot="library" />
-      <Journal slot="journal" />
-      <Community slot="salon" />
-      <Follow slot="follow" />
-      <Footer slot="footer" />
-    </Landing>
+    <div class="salon-landing">
+      <a class="salon-skip" href="#main">Skip to content</a>
+      <Navbar client:load />
+      <main id="main">
+        <Hero />
+        <Carousel />
+        <QuoteHardDays client:load />
+        <Library />
+        <Journal />
+        <QuoteStars client:load />
+        <Community />
+        <Follow />
+      </main>
+      <Footer />
+      <CharacterSheet client:load />
+    </div>
   </body>
 </html>

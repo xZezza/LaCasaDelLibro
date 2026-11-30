@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { READ, WOODS } from "../../../data/landing/library.js";
+import { READ, WOODS } from "../../../../data/landing/library.js";
 
 const FEATURED_MATERIALS = ["Walnut", "Oak", "Cream", "Sage", "Lavender"]
   .map(name => WOODS.find(wood => wood.name === name));

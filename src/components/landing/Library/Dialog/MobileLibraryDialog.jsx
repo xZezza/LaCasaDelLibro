@@ -1,12 +1,12 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { BOOK_SEARCH_NOTE, mkDeco } from "../../../data/landing/library.js";
-import { MOBILE_WOODS, MOBILE_WALLS, MOBILE_GROUPS, MOBILE_ORDERS, MOBILE_DECORATIONS, STATUS_LABELS, SHELF_LABELS, MOBILE_SHELF_COUNT, libraryBookInfo } from "../../../data/landing/mobile-library.js";
-import { arrangeLibrary, bookStatus, chooseShelfCover, groupLibrary, moveLibraryItem, placeLibraryBook, twoShelfLibrary } from "../../../lib/mobile-library.js";
-import useMobileLibraryActivation from "../../../hooks/useMobileLibraryActivation.js";
-import useMobileLibraryDrag from "../../../hooks/useMobileLibraryDrag.js";
-import MobileLibraryScene, { MobileBookArt } from "./Scene.jsx";
-import "../shared/actions.css";
-import "./styles.css";
+import { BOOK_SEARCH_NOTE, mkDeco } from "../../../../data/landing/library.js";
+import { MOBILE_WOODS, MOBILE_WALLS, MOBILE_GROUPS, MOBILE_ORDERS, MOBILE_DECORATIONS, STATUS_LABELS, SHELF_LABELS, MOBILE_SHELF_COUNT, libraryBookInfo } from "../../../../data/landing/mobile-library.js";
+import { arrangeLibrary, bookStatus, chooseShelfCover, groupLibrary, moveLibraryItem, placeLibraryBook, twoShelfLibrary } from "../../../../lib/mobile-library.js";
+import useMobileLibraryActivation from "../../../../hooks/useMobileLibraryActivation.js";
+import useMobileLibraryDrag from "../../../../hooks/useMobileLibraryDrag.js";
+import MobileLibraryScene, { MobileBookArt } from "./MobileLibraryScene.jsx";
+import "../../shared/actions.css";
+import "./MobileLibraryDialog.css";
 
 // Feather-style interface icons, matching the landing navigation.
 const paths = {

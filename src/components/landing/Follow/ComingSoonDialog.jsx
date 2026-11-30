@@ -1,7 +1,7 @@
 import "../shared/actions.css";
 import "../shared/dialog.css";
 import React from "react";
-import "./styles.css";
+import "./ComingSoonDialog.css";
 
 export default function ModalComingSoon({ name, onClose }) {
   return (

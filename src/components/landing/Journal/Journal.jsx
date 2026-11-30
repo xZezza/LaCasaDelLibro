@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import GuestQuote from "../QuoteText/GuestQuote.jsx";
+import GuestQuote from "../Quotes/GuestQuote.jsx";
 import BookPreview from "./BookPreview";
 import DesktopNotebook from "./DesktopNotebook";
 import MobileNotebook from "./MobileNotebook";

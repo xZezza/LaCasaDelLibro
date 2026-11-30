@@ -1,5 +1,5 @@
 import React from "react";
-import { illustratedCoverFor } from "../../../data/landing/illustrated-covers.js";
+import { illustratedCoverFor } from "../../../../data/landing/illustrated-covers.js";
 
 export default function LibraryBookFaces({ title }) {
   const cover = illustratedCoverFor(title);

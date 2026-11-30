@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
-import StoryGuests from "../StoryGuests";
-import QuoteText from "./index.jsx";
+import StoryGuests from "../Characters/StoryGuests.jsx";
+import QuoteText from "./QuoteText.jsx";
 
 export default function GuestQuote({ name, placement, text, author, book, children }) {
   const quote = useRef(null);

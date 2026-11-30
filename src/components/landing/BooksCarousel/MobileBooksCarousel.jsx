@@ -1,10 +1,10 @@
 import React, { useEffect, useRef, useState } from "react";
-import IllustratedCover from "../BookCover/IllustratedCover.jsx";
+import IllustratedCover from "./IllustratedCover.jsx";
 import { MEDIA_QUERIES } from "../../../config/breakpoints.js";
 import { imageAsset } from "../../../lib/image-assets.js";
 import { illustratedCoverFor } from "../../../data/landing/illustrated-covers.js";
 import useMobileBooksAutoplay from "../../../hooks/useMobileBooksAutoplay.js";
-import "./styles.css";
+import "./MobileBooksCarousel.css";
 
 export default function MobileBooksCarousel({ books, onOpen, dialogOpen }) {
   const viewportRef = useRef(null);

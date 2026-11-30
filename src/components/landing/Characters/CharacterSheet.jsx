@@ -6,7 +6,7 @@ import profiles from "../../../data/character-profiles.json";
 import { imageAsset } from "../../../lib/image-assets.js";
 import DrawerHandle from "../shared/DrawerHandle.jsx";
 import { MEDIA_QUERIES } from "../../../config/breakpoints.js";
-import "./styles.css";
+import "./CharacterSheet.css";
 
 export function openCharacterSheet(id, trigger) {
   window.dispatchEvent(new CustomEvent("salon:character", { detail: { id, trigger } }));

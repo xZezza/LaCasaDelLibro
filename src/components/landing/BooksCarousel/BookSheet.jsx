@@ -3,10 +3,10 @@ import "../shared/dialog.css";
 import DrawerHandle from "../shared/DrawerHandle.jsx";
 import { MEDIA_QUERIES } from "../../../config/breakpoints.js";
 import "../shared/typography.css";
-import BookCover from "../BookCover";
+import BookCover from "./BookCover.jsx";
 import { imageAsset } from "../../../lib/image-assets.js";
 import React, { useId, useRef, useState } from "react";
-import "./styles.css";
+import "./BookSheet.css";
 
 const fields = [
   { key: "character", label: "Favourite character", hint: "who stole your heart?", icon: "heart", limit: 120 },

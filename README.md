@@ -52,18 +52,17 @@ Le decisioni già definite e quelle ancora aperte sono in `docs/brief.md`.
 
 ## Struttura
 
-- `src/pages/index.astro`: ingresso della pagina, metadati, font e favicon.
-- `src/components/landing/index.jsx`: composizione delle sezioni.
-- `src/components/landing/NomeComponente/index.jsx` e `styles.css`: componente e stile nella stessa cartella.
-- `src/components/landing/LandingController.js`: stato condiviso e azioni della dimostrazione.
+- `src/pages/index.astro`: ingresso della pagina, metadati e ordine delle sezioni.
+- `src/components/landing/Library/`: sezione, stato, anteprime e dialoghi desktop e mobile.
+- `src/components/landing/BooksCarousel/`: sezione, caroselli, copertine e scheda libro.
+- `src/components/landing/Quotes/` e `src/components/landing/Characters/`: citazioni, comparse e scheda personaggio.
 - `src/data/landing/`: catalogo dimostrativo, colori e configurazioni dei libri.
 - `src/data/library-visitors.json`: catalogo delle comparse approvate.
 - `src/hooks/`: comportamento riutilizzabile, come il ridimensionamento della finestra della libreria.
 - `src/lib/`: utility per serializzare la libreria.
 - `src/config/breakpoints.js`: soglie dei dispositivi usate dal comportamento JavaScript.
-- `src/styles/global.css`: reset, token e accessibilità generale; nessuna regola specifica delle sezioni.
+- `src/styles/global.css`: reset, token e accessibilità generale. `src/components/landing/styles.css`: cornice e regole comuni a tutta la landing.
 - `src/components/landing/shared/`: stili comuni definiti una sola volta.
-- `QuoteText`, `StarField`, `FairyLights`, `ReadingThread` e `BookCover`: effetti e copertine dimostrative con CSS dedicato.
 - `public/images/`: sottocartelle `branding`, `hero`, `community`, `decorations`, `characters`.
 - `tests/`: controlli sullo stato della libreria; `scripts/check-project.mjs`: verifica della struttura e degli asset.
 

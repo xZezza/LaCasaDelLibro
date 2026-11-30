@@ -3,8 +3,8 @@ import { createPortal } from "react-dom";
 import { MEDIA_QUERIES } from "../../../config/breakpoints.js";
 import { COVERS } from "../../../data/landing/books.js";
 import ModalAccessibility from "../../../hooks/ModalAccessibility.jsx";
-import MobileBooksCarousel from "../MobileBooksCarousel/index.jsx";
-import ModalBookSheet from "../ModalBookSheet/index.jsx";
+import MobileBooksCarousel from "./MobileBooksCarousel.jsx";
+import ModalBookSheet from "./BookSheet.jsx";
 import DesktopBooksCarousel from "./DesktopBooksCarousel.jsx";
 
 export default function BooksCarousel() {

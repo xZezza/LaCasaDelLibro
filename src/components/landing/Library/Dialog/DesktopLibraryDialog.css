@@ -1311,3 +1311,13 @@
     .library-customize-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; }
   }
 }
+
+@layer guests {
+  .library-pet-placement {
+    position: absolute;
+    z-index: 4;
+    width: var(--shelf-guest-size, 112px);
+    height: var(--shelf-guest-size, 112px);
+    pointer-events: none;
+  }
+}

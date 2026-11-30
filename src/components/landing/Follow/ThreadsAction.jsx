@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import ModalAccessibility from "../../../hooks/ModalAccessibility.jsx";
-import ModalComingSoon from "../ModalComingSoon";
+import ModalComingSoon from "./ComingSoonDialog.jsx";
 
 export default function ThreadsAction() {
   const [open, setOpen] = useState(false);

@@ -1,9 +1,0 @@
-@layer guests {
-  .library-pet-placement {
-    position: absolute;
-    z-index: 4;
-    width: var(--shelf-guest-size, 112px);
-    height: var(--shelf-guest-size, 112px);
-    pointer-events: none;
-  }
-}
