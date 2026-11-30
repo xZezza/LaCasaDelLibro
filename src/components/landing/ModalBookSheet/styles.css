@@ -293,7 +293,7 @@
 @layer components {
   .book-sheet-art { overflow: clip; }
   .book-sheet-book-scene { display: block; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
-  .book-sheet-book-scene:focus-visible { outline: 2px solid #e9cc84; outline-offset: 12px; }
+  .book-sheet-book-scene:focus-visible { outline: var(--salon-focus-ring-width, 2px) solid #e9cc84; outline-offset: 12px; }
   .book-sheet-motion { width: 100%; transform-style: preserve-3d; }
   .book-sheet-motion[data-motion="fan"] { animation: book-sheet-fan-fit 1.8s cubic-bezier(.45,0,.55,1) both; }
   .book-sheet-motion[data-motion="spin"] { animation: book-sheet-spin 2.8s cubic-bezier(.45,0,.55,1) both; }

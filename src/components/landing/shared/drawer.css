@@ -57,7 +57,7 @@
     }
 
     .salon-drawer-handle:focus-visible { outline: none; }
-    .salon-drawer-handle:focus-visible::before { outline: 2px solid light-dark(#a17a4e, oklch(0.81 0.10 80)); outline-offset: 4px; opacity: 1; }
+    :root:not([data-focus-input="pointer"]) .salon-drawer-handle:focus-visible::before { outline: 2px solid light-dark(#a17a4e, oklch(0.81 0.10 80)); outline-offset: 4px; opacity: 1; }
     .salon-drawer[data-drawer-state="dragging"] { user-select: none; }
     .salon-drawer[data-drawer-state="dragging"] .salon-drawer-handle { cursor: grabbing; }
     .salon-drawer[data-drawer-state="closing"] { pointer-events: none; }

@@ -35,6 +35,15 @@ const description='A home for your books and the feelings they leave behind. Exp
     <link rel="preload" href="/images/hero/reading-room.jpg" as="image" media={`(width > ${BREAKPOINTS.phoneMax}px)`}/>
   </head>
   <body>
+    <script>
+      const root = document.documentElement;
+      document.addEventListener("pointerdown", () => {
+        root.dataset.focusInput = "pointer";
+      }, { capture: true, passive: true });
+      document.addEventListener("keydown", ({ key }) => {
+        if (!["Alt", "Control", "Meta", "Shift"].includes(key)) delete root.dataset.focusInput;
+      }, { capture: true });
+    </script>
     <Landing client:load>
       <Hero slot="hero" />
       <Carousel slot="carousel" />

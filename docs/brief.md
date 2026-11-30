@@ -353,3 +353,5 @@ Hero: ridotta la velatura sul lato del testo. La maschera sinistra raggiunge la 
 26 novembre — I drawer mobile di libro e personaggio si lasciano tirare leggermente verso l'alto dalla maniglia, con resistenza progressiva e un breve rimbalzo al rilascio. Il bordo inferiore resta ancorato. Il gesto all'interno del contenuto continua a scorrere la scheda.
 
 26 novembre — Su telefono la testata della scheda libro mostra la copertina centrata. Rimossi i tre pulsanti laterali (preferiti, vista copertina, rotazione). Toccando la copertina si può ancora farla ruotare.
+
+30 novembre — Su telefono la barra con il menu resta visibile durante lo scorrimento. Il menu conserva la sua struttura con spazi più compatti e una X più piccola. I contorni per la navigazione da tastiera restano disponibili e si spengono dopo un tocco sui comandi. Nella libreria mobile i titoli sui dorsi possono andare a capo e le scritte sulle copertine seguono la larghezza del libro. Il logo del footer torna avorio in modalità ink. I ritratti nelle schede mobile sono leggermente più piccoli per avere più spazio dentro la cornice.

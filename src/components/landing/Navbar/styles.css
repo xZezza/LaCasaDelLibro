@@ -42,7 +42,19 @@
   }
 
   @media (max-width: 650px) {
-    .salon-nav { flex-wrap: nowrap; gap: 10px; padding: 10px 16px; }
+    .salon-nav {
+      position: fixed;
+      z-index: 20;
+      flex-wrap: nowrap;
+      gap: 10px;
+      padding: 9px 16px;
+    }
+
+    .salon-nav[data-scrolled] {
+      background: light-dark(oklch(0.965 0.018 82 / .96), oklch(0.185 0.028 15 / .96));
+      box-shadow: 0 1px 0 light-dark(oklch(0.25 0.035 305 / .09), oklch(0.92 0.02 85 / .12));
+      backdrop-filter: blur(10px);
+    }
     .salon-nav > a { flex: none; }
     .salon-nav > a > span { width: 52px; }
     .salon-nav > div { min-width: 0; flex-wrap: nowrap; gap: 12px; }
@@ -98,7 +110,7 @@
   /* Feather icons (MIT), stored locally; inherit ink in both themes. */
   .salon-nav-icon { display: block; width: 24px; height: 24px; background: currentColor; mask: var(--nav-icon) center / contain no-repeat; }
   .salon-nav-icon-menu { --nav-icon: url('/images/icons/menu.svg'); }
-  .salon-nav-icon-close { --nav-icon: url('/images/icons/x.svg'); width: 26px; height: 26px; }
+  .salon-nav-icon-close { --nav-icon: url('/images/icons/x.svg'); width: 18px; height: 18px; }
 
   .salon-mobile-menu {
     position: fixed;
@@ -107,10 +119,10 @@
     max-width: none;
     max-height: calc(100dvh - 16px);
     margin: 0;
-    padding: 14px 28px max(22px, env(safe-area-inset-bottom));
+    padding: 12px 26px max(18px, env(safe-area-inset-bottom));
     border: 0;
     border-radius: 26px 26px 0 0;
-    background: light-dark(oklch(0.965 0.025 65), oklch(0.23 0.025 305));
+    background: light-dark(oklch(0.975 0.016 75), oklch(0.22 0.026 305));
     color: light-dark(oklch(0.25 0.035 305), oklch(0.92 0.02 85));
     overscroll-behavior: contain;
     overflow-y: auto;
@@ -129,28 +141,35 @@
     .salon-mobile-menu[open] { transform: translateY(100%); opacity: 0; }
     .salon-mobile-menu[open]::backdrop { opacity: 0; }
   }
-  .salon-mobile-menu-handle { width: 40px; height: 5px; margin: 0 auto 3px; border-radius: 99px; background: light-dark(oklch(0.65 0.035 305 / .5), oklch(0.75 0.035 305 / .5)); }
+  .salon-mobile-menu-handle { width: 32px; height: 3px; margin: 0 auto 2px; border-radius: 99px; background: light-dark(oklch(0.65 0.035 305 / .5), oklch(0.75 0.035 305 / .5)); }
   .salon-mobile-menu-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0; }
-  .salon-mobile-menu-heading h2 { margin: 0; font-family: 'Jost', system-ui, sans-serif; font-size: 16px; font-weight: 600; line-height: 1.4; }
-  .salon-menu-close { display: inline-flex; width: 44px; margin-right: -10px; padding: 0; }
+  .salon-mobile-menu-heading h2 { margin: 0; font-family: 'Jost', system-ui, sans-serif; font-size: 14px; font-weight: 500; line-height: 1.4; }
+  .salon-menu-close {
+    display: inline-flex;
+    width: 44px;
+    margin-right: -8px;
+    padding: 0;
+    border-radius: 50%;
+    color: light-dark(oklch(0.48 0.04 305), oklch(0.79 0.025 305));
+  }
   .salon-mobile-menu-links { display: flex; flex-direction: column; }
   .salon-mobile-menu-links a {
     display: flex;
     align-items: center;
-    min-height: 58px;
-    padding: 10px 0;
+    min-height: 50px;
+    padding: 8px 0;
     border-bottom: 1px solid light-dark(oklch(0.45 0.035 305 / .12), oklch(0.85 0.02 85 / .14));
     color: inherit;
     font-family: 'Cormorant Garamond', serif;
-    font-size: 29px;
+    font-size: 26px;
     font-weight: 400;
     line-height: 1.25;
     text-decoration: none;
     transition: color 160ms ease;
   }
   .salon-mobile-menu-links a:hover { color: light-dark(oklch(0.5 0.09 300), oklch(0.78 0.09 300)); }
-  .salon-mobile-menu-theme { display: inline-flex; justify-content: flex-start; gap: 14px; margin-top: 14px; padding: 0; font-size: 16px; }
-  .salon-mobile-menu-theme svg { width: 24px; height: 24px; }
+  .salon-mobile-menu-theme { display: inline-flex; justify-content: flex-start; gap: 10px; margin-top: 10px; padding: 0; font-size: 14px; }
+  .salon-mobile-menu-theme svg { width: 20px; height: 20px; }
   .salon-mobile-menu :is(a, button):focus-visible { outline-offset: 2px; }
   @media (prefers-reduced-motion: reduce) {
     .salon-mobile-menu, .salon-mobile-menu::backdrop, .salon-mobile-menu-links a { transition: none; }

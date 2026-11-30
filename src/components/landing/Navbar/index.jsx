@@ -18,6 +18,7 @@ function ThemeIcon({ dark }) {
 export default function Navbar() {
   const [dark, setDark] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const navRef = useRef(null);
   const dialogRef = useRef(null);
   const backdropPress = useRef(false);
   const toggleTheme = () => {
@@ -30,6 +31,18 @@ export default function Navbar() {
     dialogRef.current.showModal();
     setMenuOpen(true);
   };
+
+  useEffect(() => {
+    const nav = navRef.current;
+    const update = () => nav.toggleAttribute("data-scrolled", window.scrollY > 24);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("pageshow", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("pageshow", update);
+    };
+  }, []);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -56,7 +69,7 @@ export default function Navbar() {
 
   return (
     <>
-      <nav aria-label="Main navigation" className="salon-s5 salon-nav">
+      <nav ref={navRef} aria-label="Main navigation" className="salon-s5 salon-nav">
         <a href="#top" aria-label="The Salon" className="salon-s1">
           <span role="img" aria-label="The Salon" className="salon-s0" />
         </a>

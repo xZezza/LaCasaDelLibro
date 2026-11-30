@@ -19,7 +19,7 @@
   }
   .community-forum-back .community-forum-chevron { transform: rotate(180deg); }
   .community-forum-back:focus-visible,
-  .community-forum-close:focus-visible { outline: 2px solid var(--forum-accent); outline-offset: 4px; }
+  .community-forum-close:focus-visible { outline: var(--salon-focus-ring-width, 2px) solid var(--forum-accent); outline-offset: 4px; }
   .community-forum-hand[data-expanded="true"] { margin-inline: 0; padding-block: 48px 0; }
   .community-forum-hand[data-expanded="true"] .community-forum-sheet[data-active="true"] {
     --forum-content-width: 100cqi;
@@ -84,7 +84,7 @@
     text-align: left;
     cursor: pointer;
   }
-  .community-forum-select:focus-visible { outline: 2px solid #dfbf71; outline-offset: 4px; }
+  .community-forum-select:focus-visible { outline: var(--salon-focus-ring-width, 2px) solid #dfbf71; outline-offset: 4px; }
   @media (prefers-reduced-motion: reduce) {
     .community-forum-sheet, .community-forum-hand { transition: none; }
   }
@@ -150,7 +150,7 @@
   }
   .community-forum-spoilers summary::-webkit-details-marker { display: none; }
   .community-forum-spoilers summary:focus-visible {
-    outline: 2px solid var(--forum-accent);
+    outline: var(--salon-focus-ring-width, 2px) solid var(--forum-accent);
     outline-offset: -4px;
   }
   .community-forum-warning { display: grid; gap: 9px; padding-block: 20px; font-size: 15px; line-height: 1.45; }

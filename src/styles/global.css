@@ -53,7 +53,7 @@
   [draggable="true"]:focus-visible,
   select:focus-visible,
   textarea:focus-visible {
-    outline: 2px solid #8466a6;
+    outline: var(--salon-focus-ring-width, 2px) solid #8466a6;
     outline-offset: 4px;
   }
 
@@ -72,6 +72,10 @@
 
 @layer components {
   @media (max-width: 650px) {
+    :root[data-focus-input="pointer"] { --salon-focus-ring-width: 0px; }
+
+    :root[data-focus-input="pointer"] :is(input, textarea, select) { --salon-focus-ring-width: 2px; }
+
     :root {
       --mobile-page-gutter: 20px;
       --mobile-section-gap: 32px;

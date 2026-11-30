@@ -50,9 +50,27 @@
   .ml-item-deco { box-shadow: none; z-index: 1; }
   .ml-binding, .ml-cover-image { position: absolute; display: block; inset: 0; width: 100%; height: 100%; background-repeat: no-repeat; border-radius: 2px; pointer-events: none; overflow: hidden; }
   .ml-binding { display: flex; align-items: center; justify-content: center; background-size: 300% 200%; box-shadow: inset 2px 0 1px #20131935; }
-  .ml-binding > span { writing-mode: vertical-rl; transform: rotate(180deg); max-height: calc(100% - 11px); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: 500 var(--spine-font, 10px)/1.15 "Cormorant Garamond", serif; text-shadow: 0 1px 1px #20121e; }
-  .ml-binding-face { align-items: flex-start; padding-top: 12px; }
-  .ml-binding-face > span { writing-mode: horizontal-tb; transform: none; text-align: center; white-space: normal; padding: 0 5px; font-size: 13px; max-height: 55%; }
+  .ml-binding > span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    max-inline-size: calc(100% - 10px);
+    max-block-size: 100%;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    text-align: center;
+    text-wrap: balance;
+    font: 500 var(--spine-font, 10px)/1.02 "Cormorant Garamond", serif;
+    text-shadow: 0 1px 1px #20121e;
+  }
+  .ml-binding-face { container-type: inline-size; align-items: flex-start; padding-top: 12px; }
+  .ml-binding-face > span {
+    writing-mode: horizontal-tb;
+    transform: none;
+    max-inline-size: 100%;
+    max-block-size: 55%;
+    padding-inline: 4px;
+    font-size: clamp(10px, 17cqi, 22px);
+  }
   .ml-cover-image { background-size: contain; background-position: center; }
   .ml-live-cover-title { position: absolute; inset: 19% 6% auto; text-align: center; color: #f8edcf; font: 500 10px/1.03 "Cormorant Garamond", serif; text-shadow: 0 1px 2px #18392e; }
   .ml-ornament-image { position: absolute; inset: 0; display: block; width: 100%; height: 100%; background-repeat: no-repeat; pointer-events: none; }
@@ -71,7 +89,6 @@
   .ml-zoom-controls > span { font-size: 9px; letter-spacing: .13em; text-transform: uppercase; color: var(--ml-muted); }
   .ml-zoom-controls > div { display: flex; }
   .ml-room-zoom { padding-top: 0; }
-  .mobile-library-dialog[data-close-up="true"] .ml-binding-face > span { font-size: 22px; }
   .mobile-library-dialog[data-close-up="true"] .ml-live-cover-title { font-size: 18px; }
   .ml-room-zoom .ml-shelf { margin-bottom: 0; }
   .ml-room-zoom .ml-shelf-scroll { padding-bottom: 58px; }
